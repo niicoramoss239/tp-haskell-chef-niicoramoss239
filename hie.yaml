@@ -1,0 +1,7 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "tp-HaskellChef-niicoramoss239:lib"
+
+    - path: "./test"
+      component: "tp-HaskellChef-niicoramoss239:test:tp-HaskellChef-niicoramoss239-test"
